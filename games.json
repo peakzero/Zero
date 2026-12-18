@@ -1,0 +1,14 @@
+{
+  "games": [
+    {
+      "id": "melatonin",
+      "title": "Melatonin",
+      "tagline": "Every Dream Has a Beat. Catch It Before You Wake.\nA Rhythm Game by Half Asleep, Ported to WebGL by Zaddy",
+      "logo": "media/melatonin/logo.png",
+      "poster": "media/melatonin/poster.jpg",
+      "videos": [],
+      "accent": "#BD6EC0",
+      "url": "https://melatonin.zaddy.space/"
+    }
+  ]
+}
