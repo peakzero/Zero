@@ -235,7 +235,7 @@
   // with  ?source=https://host/path/games.json
   // ---------------------------------------------------------------
   const Feed = (() => {
-    const CONFIG = { repo: null /* "owner/name" */, branch: "main", manifest: "games.json", clipMaxMs: 45000, stillMs: 9000, timeoutMs: 7000 };
+    const CONFIG = { repo: "peakzero/Zero" /* "owner/name" */, branch: "main", manifest: "games.json", clipMaxMs: 45000, stillMs: 9000, timeoutMs: 7000 };
     // Built in: shipped with the launcher. A games.json (repo or ?source=) adds more after these.
     const BUILTIN = [
       { id: "melatonin", title: "Melatonin", tagline: "Every Dream Has a Beat. Catch It Before You Wake.\nA Rhythm Game by Half Asleep, Ported to WebGL by Zaddy",
@@ -273,7 +273,7 @@
         id: String(g.id || g.title), title: g.title || g.id, tagline: g.tagline || "",
         videos: [].concat(g.videos || g.video || []).map(abs).filter(Boolean),
         poster: abs(g.poster), art: g.art || "", logo: abs(g.logo), url: g.url ? abs(g.url) : "", accent: g.accent || ""
-      })).filter(g => g.title));
+      })).filter(g => g.title && !BUILTIN.some(b => b.id === g.id)));
       note.textContent = from === "offline" ? "Couldn't reach the games repo." : from === "cached" ? "Offline. Showing the last saved list." : "";
       note.classList.toggle("on", !!note.textContent);
       pager.innerHTML = games.length ? games.map((g, i) => `<button aria-label="${g.title.replace(/"/g, "&quot;")}" data-i="${i}"><i></i></button>`).join("") : "";

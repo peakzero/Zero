@@ -1,0 +1,20 @@
+{
+  "games": [
+    {
+      "id": "redline",
+      "title": "REDLINE",
+      "tagline": "A chill item-extraction shooter.",
+      "videos": ["media/redline/gameplay-1.webm", "media/redline/gameplay-2.webm"],
+      "poster": "media/redline/poster.jpg",
+      "url": "https://example.com/redline"
+    },
+    {
+      "id": "another",
+      "title": "Another Game",
+      "tagline": "One clip is fine too.",
+      "video": "media/another/trailer.mp4",
+      "poster": "media/another/poster.jpg",
+      "url": "https://example.com/another"
+    }
+  ]
+}
